@@ -172,7 +172,7 @@ Deleting duplicate photos is one of the easiest ways to free up storage on your 
 ✅ 100% private, on-device processing
 ✅ Free to use with no hidden fees
 
-Ready to clean your photo library? [Download Ezy Photo Clean from the App Store](https://apps.apple.com/app/id6740610081) and reclaim your iPhone storage today!
+Ready to clean your photo library? [Download Ezy Photo Clean from the App Store](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415) and reclaim your iPhone storage today!
 
 ---
 
@@ -433,7 +433,7 @@ While the methods above help with general storage, **Ezy Photo Clean** specializ
 
 > "The similar photo feature is a game-changer. I had 50 shots of the same sunset – kept the best 3." - David L.
 
-[Download Ezy Photo Clean - Free on App Store](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Free on App Store](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ## Prevention: Stop Storage Issues Before They Start
 
@@ -481,7 +481,7 @@ You don't need to delete your precious photos to free up iPhone storage! By foll
 **Total time**: 20 minutes
 **Storage saved**: 10-30GB on average
 
-Ready to optimize your photo library? [Download Ezy Photo Clean](https://apps.apple.com/app/id6740610081) and start freeing up space while keeping all your memories!
+Ready to optimize your photo library? [Download Ezy Photo Clean](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415) and start freeing up space while keeping all your memories!
 
 ---
 
@@ -670,7 +670,7 @@ Sure, you CAN do it manually. But why would you?
 
 AI photo cleaners like Ezy Photo Clean scan faster, find more, and save you hours of tedious work. The only real question is: **What will you do with all that free time?**
 
-Ready to stop scrolling and start deleting? [Download Ezy Photo Clean](https://apps.apple.com/app/id6740610081) and clean your photo library in 15 minutes.
+Ready to stop scrolling and start deleting? [Download Ezy Photo Clean](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415) and clean your photo library in 15 minutes.
 
 ---
 
@@ -968,7 +968,7 @@ Photo organization isn't about spending hours sorting. It's about:
 
 **That's it.** You don't need a complex system. You need a simple routine.
 
-Ready to finally organize your camera roll? [Download Ezy Photo Clean](https://apps.apple.com/app/id6740610081) and start with an AI-powered cleanup that takes 10 minutes instead of 10 hours.
+Ready to finally organize your camera roll? [Download Ezy Photo Clean](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415) and start with an AI-powered cleanup that takes 10 minutes instead of 10 hours.
 
 ---
 
@@ -1188,7 +1188,7 @@ It's full because you have:
 
 Stop deleting apps. Start deleting duplicates.
 
-[Download Ezy Photo Clean - Free iPhone Cleaner](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Free iPhone Cleaner](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -1426,7 +1426,7 @@ What you probably don't need:
 
 The best part? You get the exact same results.
 
-[Download Ezy Photo Clean - Actually Free Photo Cleaner](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Actually Free Photo Cleaner](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -1674,7 +1674,7 @@ It's about:
 2. Add 10 photos to each (3 min)
 3. Done
 
-[Download Ezy Photo Clean - Free Album Organizer](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Free Album Organizer](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -1939,7 +1939,7 @@ You need:
 **Delete 1,000 photos in 10 minutes.**
 **It's actually easy.**
 
-[Download Ezy Photo Clean - The Easy Photo Clean App](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - The Easy Photo Clean App](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -2139,7 +2139,7 @@ Everything else is extra.
 
 **Ezy Photo Clean has all 5 core features, free.**
 
-[Download Ezy Photo Clean - Best Photo Cleaner iOS](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Best Photo Cleaner iOS](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -2362,7 +2362,7 @@ Photo removal iOS is safe if you:
 **Don't be scared to clean your photos.**
 **Just be smart about it.**
 
-[Download Ezy Photo Clean - Safe Photo Removal iOS](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Safe Photo Removal iOS](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -2603,7 +2603,7 @@ Everything else is extra.
 **Most "best" lists focus on features you don't need.**
 **This list focuses on what actually matters.**
 
-[Download Ezy Photo Clean - Best Photo Cleaner for iPhone](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - Best Photo Cleaner for iPhone](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
@@ -2815,7 +2815,7 @@ You need:
 
 **Most people waste 10GB on duplicates and large files they don't even remember taking.**
 
-[Download Ezy Photo Clean - iPhone Photo Cleaner](https://apps.apple.com/app/id6740610081)
+[Download Ezy Photo Clean - iPhone Photo Cleaner](https://apps.apple.com/id/app/ezy-photo-clean/id6755877415)
 
 ---
 
